@@ -159,3 +159,4 @@ td.wrap{min-width:160px}
 .legend li{display:flex;align-items:center;gap:8px;min-width:0}
 .sw{flex:none;width:14px;height:14px;border-radius:4px;display:inline-block}
 .sw-good{background:#3ddc97} .sw-watch{background:#ffb547} .sw-act{background:#ff6b6b} .sw-none{background:#5b6a80}
+.card a{color:var(--accent-text);text-decoration:underline;text-underline-offset:2px}

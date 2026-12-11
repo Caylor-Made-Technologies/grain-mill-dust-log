@@ -240,6 +240,14 @@ function areasHTML(){
     <label class="f" for="restore">Restore from a backup<textarea id="restore" placeholder="Paste a backup here"></textarea></label>
     <button class="btn block" data-act="restore">Restore</button>
     <p class="err" id="restoreMsg" hidden></p>
+  </div>
+  <h2 class="sec">About, privacy &amp; terms</h2>
+  <div class="card stack">
+    <p class="note flush"><strong>Safety:</strong> this app is a record-keeping aid. It does not make a plant compliant with OSHA, NFPA 61, NFPA 652 or any other standard, and it doesn't replace your plant's written combustible dust program, hazard analysis or supervisor sign-off. Follow your plant's procedures.</p>
+    <p class="note flush"><strong>Privacy:</strong> everything you enter, photos included, stays on this device. No accounts, no server, no cookies, no analytics, and nothing is sent anywhere. To erase everything, clear this site's data in your browser settings (removing an area keeps its past entries).</p>
+    <p class="note flush"><strong>Terms:</strong> free to use and provided as-is, with no warranty. Meant for adults at work; not directed at children under 13. Policy text is a template and has not been reviewed by an attorney.</p>
+    <p class="note flush"><strong>Licenses:</strong> fonts are under the SIL Open Font License (<a href="fonts/Inter-OFL.txt">Inter</a>, <a href="fonts/Montserrat-OFL.txt">Montserrat</a>). The 3D view uses three.js (MIT); its notice is at the end of its file.</p>
+    <p class="meta">Caylor Made Technologies · Hereford, TX 79045 · <a href="mailto:jonathoncaylor2@gmail.com">jonathoncaylor2@gmail.com</a></p>
   </div>`;
 }
 
